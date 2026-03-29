@@ -82,5 +82,3 @@ logs/trading_bot.log
 - Only BTCUSDT symbol tested
 - Stop order implemented as Stop-Limit
 
-## Author
-Python Trading Bot – Internship Assignment Submission
